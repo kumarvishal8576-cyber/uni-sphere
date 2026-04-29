@@ -1,0 +1,109 @@
+/* 🔹 Page */
+.marketplace {
+  padding: 20px;
+  color: #111827;   /* ✅ ensure text visible */
+}
+
+/* 🔝 Header */
+.market-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.market-header h1 {
+  font-size: 28px;
+  color: #111827;   /* ✅ visible */
+}
+
+/* ➕ Sell Button */
+.sell-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #4F46E5, #7C3AED);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.sell-btn:hover {
+  transform: scale(1.05);
+}
+
+/* 🔍 Search Bar */
+.search-bar {
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* 📦 Grid */
+.product-grid {
+  margin-top: 30px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* 📦 Card */
+.product-card {
+  width: 200px;
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  text-align: center;
+  transition: 0.3s;
+
+  color: #111827;   /* ✅ FIX: text visible */
+  display: flex;              /* ✨ better layout */
+  flex-direction: column;
+  align-items: center;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+/* 🖼️ Image */
+.product-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* 🧾 Product Name */
+.product-card h3 {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #111827;   /* ✅ ensure visible */
+}
+
+/* 💰 Price */
+.product-card p {
+  color: #4F46E5;
+  font-weight: bold;
+}
+
+/* 🛒 Button */
+.buy-btn {
+  margin-top: 10px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 15px;
+  background: #4F46E5;
+  color: white;
+  cursor: pointer;
+}
+
+.sell-btn {
+     margin-top: 10px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 15px;
+  background: #4F46E5;
+  color: white;
+  cursor: pointer;
+}

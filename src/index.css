@@ -1,0 +1,209 @@
+*{
+  margin: 0px;
+  padding: 0px;
+}
+
+body {
+  background-color: black;
+  color: white;
+}
+
+/*  Hero Section */
+.hero {
+  position: relative;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  overflow: hidden;
+}
+
+/*  Content */
+.hero-content h1 {
+  font-size: 48px;
+  font-weight: bold;
+  color: #3056a8;
+}
+
+.hero-content span {
+  background: linear-gradient(135deg, #4F46E5, #7C3AED);
+  
+  background-clip: text;          
+  -webkit-background-clip: text;  
+  
+  color: transparent;             
+}
+
+.hero-content p {
+  margin-top: 15px;
+  font-size: 18px;
+  color: #6B7280;
+  font-weight: 500;
+}
+
+/*  Buttons */
+.hero-buttons {
+  margin-top: 25px;
+}
+
+.primary-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #4F46E5, #7C3AED);
+  color: white;
+  margin-right: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.primary-btn:hover {
+  transform: scale(1.05);
+}
+
+.secondary-btn {
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: 1px solid #4F46E5;
+  background: transparent;
+  color: #4F46E5;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.secondary-btn:hover {
+  background: #4F46E5;
+  color: white;
+}
+
+/*  Background Glow */
+.hero-bg {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: linear-gradient(135deg, #4F46E5, #7C3AED);
+  filter: blur(120px);
+  opacity: 0.3;
+  z-index: -1;
+}
+
+
+
+
+
+/*  Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.7);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  z-index: 1000;
+}
+
+/*  Container */
+.nav-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/*  Logo section */
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/*  Logo image */
+.logo-container .img {
+  width: 40px;
+  height: 40px;
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(135deg, #4F46E5, #7C3AED);
+  background-image: url(https://cdn.dribbble.com/userupload/37621665/file/original-99918593eee8971e962344ea6dc7d5e0.png?resize=752x&vertical=center);
+  background-size: cover;
+
+  border-radius: 50%;   /* perfect circle */
+  
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+/*  Logo text (gradient) */
+.logo-text {
+  font-size: 22px;
+  font-weight: bold;
+  background: linear-gradient(135deg, #4F46E5, #7C3AED);
+  background-clip: text;          
+  -webkit-background-clip: text;  
+  
+  color: transparent;     
+}
+
+/*  Nav links */
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+/*  Individual link */
+.nav-item {
+  text-decoration: none;
+  color: #374151;
+  font-weight: 500;
+  position: relative;
+  transition: 0.3s;
+}
+
+/*  Hover underline effect */
+.nav-item::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background: #4F46E5;
+  transition: 0.3s;
+}
+
+.nav-item:hover::after {
+  width: 100%;
+}
+
+
+
+/*  Signup button */
+.signup-btn {
+  padding: 8px 18px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #4F46E5, #7C3AED);
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.signup-btn:hover {
+  transform: scale(1.05);
+}
+
+/* 📱 Responsive (simple) */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+}

@@ -1,0 +1,51 @@
+/* 🔹 Page */
+.signup-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #4F46E5, #7C3AED);
+}
+
+/* 📦 Box */
+.signup-box {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 320px;
+  text-align: center;
+  color: black;
+}
+
+.signup-box h2 {
+  margin-bottom: 20px;
+}
+
+/* 🧾 Form */
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.signup-form input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* 🔘 Button */
+.signup-form button {
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 20px;
+  background: #4F46E5;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.signup-form button:hover {
+  background: #4338CA;
+}

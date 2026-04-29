@@ -1,0 +1,98 @@
+/* 🔹 Page */
+.skills-page {
+  padding: 20px;
+}
+
+/* 🔝 Header */
+.skills-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.skills-header h1 {
+  font-size: 28px;
+  color: #111827;   /* ✅ visible text */
+}
+
+/* 🔘 Buttons */
+.post-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #4F46E5, #7C3AED);
+  color: white;
+  cursor: pointer;
+}
+
+.post-btn.small {
+  padding: 6px 12px;
+  font-size: 12px;
+}
+
+/* 🔍 Search */
+.skills-search {
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* 💻 Grid */
+.skills-grid {
+  margin-top: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* 💻 Card */
+.skill-card {
+  width: 220px;
+  padding: 20px;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  text-align: center;
+  transition: 0.3s;
+
+  color: #111827;   /* ✅ FIX: text visible */
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+}
+
+/* 🧠 Skill Name */
+.skill-card h3 {
+  margin-bottom: 15px;
+  font-size: 16px;
+  color: #111827;   /* ✅ ensure visible */
+}
+
+/* 🔘 Buttons */
+.skill-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* Hire Button */
+.hire-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 15px;
+  background: #4F46E5;
+  color: white;
+  cursor: pointer;
+}
+
+/* 🖼️ Skill Image */
+.skill-img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
